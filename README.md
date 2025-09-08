@@ -1,0 +1,1 @@
+# AICUP_2025_cardiac_muscle_image_segmentation
